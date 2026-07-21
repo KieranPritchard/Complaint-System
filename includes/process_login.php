@@ -31,7 +31,7 @@
                     $_SESSION["role"] = $row["role"];
                     $_SESSION["loggedin"] = true;
 
-                    header("location: /complaint_system/dashboard.php");
+                    header("location: /complaint_system/home.php");
                     exit; // Best practice to exit after a header redirect
                 } else {
                     header("location: /complaint_system/login.php");
