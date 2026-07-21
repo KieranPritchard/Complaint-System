@@ -29,7 +29,6 @@
                 <div class="d-flex" role="search">
                     <a class="btn btn-outline-danger" href="../actions/logout.php">Log Out</a>
                 </div>
-
             </div>
         </div>
     </nav>
