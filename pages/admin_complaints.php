@@ -3,19 +3,16 @@
     session_start();
 
     // Brings in the database connection
-    include __DIR__ . "../includes/db.php";
+    include __DIR__ . "/../includes/db.php";
 
     // Stores the complaints
     $complaints = [];
 
     // Stores the query to get all of the querys
-    $get_complaints = "SELECT * FROM complaints WHERE user_id=(?)";
+    $get_complaints = "SELECT * FROM complaints";
 
     // Prepares the statement
     if ($stmt = $conn->prepare($get_complaints)) {
-        // Binds the parameters 
-        $stmt -> bind_param("i", $_SESSION["id"]);
-
         // Executes the statement
         if ($stmt->execute()) {
             // Gets the results
