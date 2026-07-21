@@ -21,6 +21,8 @@
             // Exeuctres the statement=
             $info_stmt->execute();
 
+            $info_stmt->store_result();
+
             // Stores the result
             $rows = $info_stmt->num_rows();
 
@@ -38,7 +40,7 @@
             // Checks if the two passwords match
             if ($password === $confirm_password) {
                 // Hashes the password
-                $password = password_hash($confirm_password, PASSWORD_DEFAULT);
+                $password = password_hash($password, PASSWORD_DEFAULT);
 
                 // Stores the insert query
                 $insert_query = "INSERT INTO users (username, password, role) VALUES (?, ?, ?)";

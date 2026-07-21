@@ -26,11 +26,11 @@
                 </div>
 
                 <div class="mb-4">
-                    <label for="confirm_password" class="form-label small fw-medium">Confirm Password</label>
-                    <input type="password" class="form-control" id="confirm_password" name="confirm_password" required>
+                    <label for="confirm-password" class="form-label small fw-medium">Confirm Password</label>
+                    <input type="password" class="form-control" id="confirm-password" name="confirm-password" required>
                 </div>
 
-                <button type="submit" name="register_submit" class="btn btn-primary w-100 mb-3">Register</button>
+                <button type="submit" name="register-submit" class="btn btn-primary w-100 mb-3">Register</button>
 
                 <div class="text-center">
                     <span class="small text-muted">Already have an account? </span>
