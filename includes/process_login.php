@@ -5,7 +5,7 @@
     // Checks if the request was post
     if ($_SERVER["REQUEST_METHOD"] == "POST") {
         // Brings in the database connection
-        include __DIR__ . "./db.php";
+        include __DIR__ . "/db.php";
 
         // Stores the database query
         $login_query = "SELECT * FROM users WHERE username=(?)";
