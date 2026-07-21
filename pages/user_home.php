@@ -18,10 +18,10 @@
             <div class="collapse navbar-collapse" id="navbarSupportedContent">
                 <ul class="navbar-nav me-auto mb-2 mb-lg-0">
                     <li class="nav-item">
-                        <a class="nav-link" aria-current="page" href="/library_system/pages/student_dashboard.php">Home</a>
+                        <a class="nav-link" aria-current="page" href="/complaint_system/home.php">Home</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="/library_system/pages/student_books.php">Complaints</a>
+                        <a class="nav-link" href="/complaint_system/complaints.php">Complaints</a>
                     </li>
                 </ul>
                 <div class="d-flex" role="search">

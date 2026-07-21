@@ -20,10 +20,10 @@
                         <a class="nav-link active" aria-current="page" href="#">Home</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="/library_system/pages/users.php">Users</a>
+                        <a class="nav-link" href="/complaint_system/users.php">Users</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="/library_system/pages/books.php">Complaints</a>
+                        <a class="nav-link" href="/complaint_system/complaints.php">Complaints</a>
                     </li>
                 </ul>
                 <div class="d-flex" role="search">
