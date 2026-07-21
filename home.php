@@ -11,7 +11,9 @@
     // Checks if the userrole is admin, if not display user home page
     if ($_SESSION["role"] === "admin") {
         // Displays the admin page
+        include __DIR__ . "/pages/admin_home.php";
     } else {
         // Display the normal user page here
+        include __DIR__ . "/pages/user_home.php";
     }
 ?>
