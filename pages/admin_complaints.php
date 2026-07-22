@@ -91,7 +91,7 @@
                                     <td><?= htmlspecialchars($complaint['complaint']); ?></td>
                                     
                                     <td>
-                                        <form action="../includes/update_complaint.php" method="POST" class="d-flex gap-2">
+                                        <form action="/complaint_system/includes/update_user.php" method="POST" class="d-flex gap-2">
                                             <input type="hidden" name="id" value="<?= $complaint['id']; ?>">
                                             <select name="role" class="form-select form-select-sm">
                                                 <option value="pending" <?= $complaint['status'] == 'pending' ? 'selected' : ''; ?>>Pending</option>
