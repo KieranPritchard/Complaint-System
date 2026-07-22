@@ -82,7 +82,7 @@
                                     <td><?= htmlspecialchars($user['username']); ?></td>
                                     
                                     <td>
-                                        <form action="../includes/process_user.php" method="POST" class="d-flex gap-2">
+                                        <form action="/complaint_system/includes/update_user.php" method="POST" class="d-flex gap-2">
                                             <input type="hidden" name="user_id" value="<?= $user['id']; ?>">
                                             <select name="role" class="form-select form-select-sm">
                                                 <option value="user" <?= $user['role'] == 'user' ? 'selected' : ''; ?>>User</option>
@@ -93,7 +93,7 @@
                                     </td>
 
                                     <td class="text-end pe-4">
-                                        <form action="../includes/process_user.php" method="POST" onsubmit="return confirm('Are you sure you want to permanently delete this user?');">
+                                        <form action="/complaint_system/includes/delete_user.php" method="POST" onsubmit="return confirm('Are you sure you want to permanently delete this user?');">
                                             <input type="hidden" name="user_id" value="<?= $user['id']; ?>">
                                             <button type="submit" class="btn btn-sm btn-danger">Delete</button>
                                         </form>
