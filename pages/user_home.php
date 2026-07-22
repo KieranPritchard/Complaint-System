@@ -37,7 +37,7 @@
             <div class="col-11 col-sm-8 col-md-5 col-lg-4">
                 <div class="d-flex align-items-center justify-content-center vh-100">
                     <!-- Form to request book -->
-                    <form action="../includes/add_complaint.php" method="post" class="p-4 bg-white rounded shadow-sm" style="max-width: 400px; width: 100%">
+                    <form action="/complaint_system/includes/add_complaint.php" method="post" class="p-4 bg-white rounded shadow-sm" style="max-width: 400px; width: 100%">
                         <!-- Form title -->
                         <h3 class="mb-3">Place Complaint</h3>
                 
@@ -57,7 +57,7 @@
                         <!-- Text area for entering the complaint -->
                         <div class="mb-3">
                             <label for="complaint" class="form-label">Complaint</label>
-                            <textarea class="form-control" name="complaint" rows="3"></textarea>
+                            <textarea class="form-control" name="complaint" rows="3" required></textarea>
                         </div>
 
                         <!-- Hidden input for the user id -->

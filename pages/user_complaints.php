@@ -1,9 +1,6 @@
 <?php 
-    // Starts the session
-    session_start();
-
     // Brings in the database connection
-    include __DIR__ . "../includes/db.php";
+    include __DIR__ . "/../includes/db.php";
 
     // Stores the complaints
     $complaints = [];

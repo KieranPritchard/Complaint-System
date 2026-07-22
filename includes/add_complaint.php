@@ -23,6 +23,12 @@
                 header("location: /complaint_system/home.php");
                 exit; // Best practice to exit after a header redirect
             }
+
+            // Closes the statement
+            $stmt -> close();
         }
     }
+
+    // Closes the db connection
+    $conn -> close();
 ?>

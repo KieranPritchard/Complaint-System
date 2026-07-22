@@ -11,6 +11,7 @@
     // Checks if the userrole is admin, if not display user home page
     if ($_SESSION["role"] === "admin") {
         // Displays the admin page
+        include __DIR__ . "/pages/admin_users.php";
     } else {
         // Redirects the users to a login page
         header("location: /complaint_system/login.php");
