@@ -37,13 +37,13 @@
             <div class="col-11 col-sm-8 col-md-5 col-lg-4">
                 <div class="d-flex align-items-center justify-content-center vh-100">
                     <!-- Form to request book -->
-                    <form action="../includes/process_request.php" method="post" class="p-4 bg-white rounded shadow-sm" style="max-width: 400px; width: 100%">
+                    <form action="../includes/add_complaint.php" method="post" class="p-4 bg-white rounded shadow-sm" style="max-width: 400px; width: 100%">
                         <!-- Form title -->
                         <h3 class="mb-3">Place Complaint</h3>
                 
                         <!-- Selection to get the complaint type -->
                         <div class="mb-3">
-                            <select name="book_id" class="form-select">
+                            <select name="type" class="form-select">
                                 <option value="harassment">harassment</option>
                                 <option value="discrimination">discrimination</option>
                                 <option value="pay disputes">pay disputes</option>
