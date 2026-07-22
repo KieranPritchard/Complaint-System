@@ -1,7 +1,4 @@
 <?php 
-    // Starts the session
-    session_start();
-
     // Brings in the database connection
     include __DIR__ . "/../includes/db.php";
 
@@ -55,7 +52,7 @@
                     </li>
                 </ul>
                 <div class="d-flex" role="search">
-                    <a class="btn btn-outline-danger" href="../actions/logout.php">Log Out</a>
+                    <a class="btn btn-outline-danger" href="/complaint_system/actions/logout.php">Log Out</a>
                 </div>
             </div>
         </div>
@@ -93,7 +90,7 @@
                                     <td>
                                         <form action="/complaint_system/includes/update_complaint.php" method="POST" class="d-flex gap-2">
                                             <input type="hidden" name="id" value="<?= $complaint['id']; ?>">
-                                            <select name="role" class="form-select form-select-sm">
+                                            <select name="status" class="form-select form-select-sm">
                                                 <option value="pending" <?= $complaint['status'] == 'pending' ? 'selected' : ''; ?>>Pending</option>
                                                 <option value="in-progress" <?= $complaint['status'] == 'in-progress' ? 'selected' : ''; ?>>In Progress</option>
                                                 <option value="resolved" <?= $complaint['status'] == 'resolved' ? 'selected' : ''; ?>>Resolved</option>

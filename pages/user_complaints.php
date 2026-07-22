@@ -52,7 +52,7 @@
                     </li>
                 </ul>
                 <div class="d-flex" role="search">
-                    <a class="btn btn-outline-danger" href="../actions/logout.php">Log Out</a>
+                    <a class="btn btn-outline-danger" href="/complaint_system/actions/logout.php">Log Out</a>
                 </div>
             </div>
         </div>
